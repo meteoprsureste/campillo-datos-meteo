@@ -7,33 +7,33 @@
       <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
       <description>Current conditions, and daily, monthly, and yearly summaries</description>
       <language>en-us</language>
-      <pubDate>dom, 06 dic 2026 06:10:00 CET</pubDate>
+      <pubDate>dom, 06 dic 2026 06:20:00 CET</pubDate>
 
-      <lastBuildDate>dom, 06 dic 2026 06:10:00 CET</lastBuildDate>
+      <lastBuildDate>dom, 06 dic 2026 06:20:00 CET</lastBuildDate>
       <docs>http://blogs.law.harvard.edu/tech/rss</docs>
       <generator>weewx 3.9.1</generator>
       <ttl>10,000000 minutes</ttl>
       
       <item>
-         <title>Weather Conditions at 06/12/26 06:10:00</title>
+         <title>Weather Conditions at 06/12/26 06:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-           Outside temperature: 2,0&#176;C; 
+           Outside temperature: 2,1&#176;C; 
            Barometer: 1026,4 mbar; 
            Wind: 0,0 m/s from    N/A; 
            Rain rate: 0,0 mm/hr; 
-           Inside temperature: 14,7&#176;C
+           Inside temperature: 14,6&#176;C
          </description>
-         <pubDate>dom, 06 dic 2026 06:10:00 CET</pubDate>
+         <pubDate>dom, 06 dic 2026 06:20:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
-             Time:                06/12/26 06:10:00<br/>
-             Outside Temperature: 2,0&#176;C<br/>
-             Inside Temperature:  14,7&#176;C<br/>
-             Wind Chill:          2,0&#176;C<br/>
-             Heat Index:          2,0&#176;C<br/>
+             Time:                06/12/26 06:20:00<br/>
+             Outside Temperature: 2,1&#176;C<br/>
+             Inside Temperature:  14,6&#176;C<br/>
+             Wind Chill:          2,1&#176;C<br/>
+             Heat Index:          2,1&#176;C<br/>
              Dewpoint:            1,8&#176;C<br/>
              Humidity:            98%<br/>
              Barometer:           1026,4 mbar<br/>
@@ -44,19 +44,19 @@
       </item>
 
       <item>
-         <title>Daily Weather Summary as of 06/12/26 06:10:00</title>
+         <title>Daily Weather Summary as of 06/12/26 06:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
 	        Min outside temperature: 2,0&#176;C at 06:05:25;
          	Max outside temperature: 3,8&#176;C at 03:09:36;
-	        Min inside temperature:  14,7&#176;C at 05:40:00;
+	        Min inside temperature:  14,6&#176;C at 06:10:01;
 	        Max inside temperature:  15,1&#176;C at 00:00:02;
 	        Min barometer:           1026,2 mbar at 05:32:01;
 	        Max barometer:           1027,3 mbar at 00:05:00;
             Max wind :               0,0 m/s from    N/A at 00:00:02;
             Rain today:              0,0 mm
          </description>
-         <pubDate>dom, 06 dic 2026 06:10:00 CET</pubDate>
+         <pubDate>dom, 06 dic 2026 06:20:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
@@ -64,7 +64,7 @@
              Day:                     06 dic 2026<br/>
 	         Min Outside Temperature: 2,0&#176;C at 06:05:25<br/>
 	         Max Outside Temperature: 3,8&#176;C at 03:09:36<br/>
-	         Min Inside Temperature:  14,7&#176;C at 05:40:00<br/>
+	         Min Inside Temperature:  14,6&#176;C at 06:10:01<br/>
 	         Max Inside Temperature:  15,1&#176;C at 00:00:02<br/>
 	         Min Barometer:           1026,2 mbar at 05:32:01<br/>
 	         Max Barometer:           1027,3 mbar at 00:05:00<br/>
@@ -75,26 +75,26 @@
       </item>
 
       <item>
-         <title>Monthly Weather Summary as of 06/12/26 06:10:00</title>
+         <title>Monthly Weather Summary as of 06/12/26 06:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/month.html</link>
          <description>
 	        Min outside temperature: -1,0&#176;C at 01/12/26 08:08:42;
          	Max outside temperature: 13,1&#176;C at 04/12/26 16:16:41;
-	        Min inside temperature:  14,7&#176;C at 06/12/26 05:40:00;
+	        Min inside temperature:  14,6&#176;C at 06/12/26 06:10:01;
 	        Max inside temperature:  21,4&#176;C at 04/12/26 15:18:59;
 	        Min barometer:           1023,5 mbar at 01/12/26 15:06:02;
 	        Max barometer:           1032,3 mbar at 04/12/26 11:13:01;
             Max wind :               0,0 m/s from    N/A at 01/12/26 00:00:03;
             Rain total for month:    1,4 mm
          </description>
-         <pubDate>dom, 06 dic 2026 06:10:00 CET</pubDate>
+         <pubDate>dom, 06 dic 2026 06:20:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Month:                   diciembre 2026<br/>
 	         Max Outside Temperature: 13,1&#176;C at 04/12/26 16:16:41<br/>
 	         Min Outside Temperature: -1,0&#176;C at 01/12/26 08:08:42<br/>
 	         Max Inside Temperature:  21,4&#176;C at 04/12/26 15:18:59<br/>
-	         Min Inside Temperature:  14,7&#176;C at 06/12/26 05:40:00<br/>
+	         Min Inside Temperature:  14,6&#176;C at 06/12/26 06:10:01<br/>
 	         Min Barometer:           1023,5 mbar at 01/12/26 15:06:02<br/>
 	         Max Barometer:           1032,3 mbar at 04/12/26 11:13:01<br/>
              Max Wind :               0,0 m/s from    N/A at 01/12/26 00:00:03<br/>
@@ -104,7 +104,7 @@
       </item>
 
       <item>
-         <title>Yearly Weather Summary as of 06/12/26 06:10:00</title>
+         <title>Yearly Weather Summary as of 06/12/26 06:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/year.html</link>
          <description>
 	        Min outside temperature: -5,4&#176;C at 06/01/26 07:26:21;
@@ -116,7 +116,7 @@
             Max wind :               0,0 m/s from    N/A at 01/01/26 00:00:04;
             Rain total for year:     484,6 mm
          </description>
-         <pubDate>dom, 06 dic 2026 06:10:00 CET</pubDate>
+         <pubDate>dom, 06 dic 2026 06:20:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Year:                    2026<br/>
