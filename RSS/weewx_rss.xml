@@ -7,34 +7,34 @@
       <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
       <description>Current conditions, and daily, monthly, and yearly summaries</description>
       <language>en-us</language>
-      <pubDate>mar, 15 dic 2026 01:10:00 CET</pubDate>
+      <pubDate>mar, 15 dic 2026 01:20:00 CET</pubDate>
 
-      <lastBuildDate>mar, 15 dic 2026 01:10:00 CET</lastBuildDate>
+      <lastBuildDate>mar, 15 dic 2026 01:20:00 CET</lastBuildDate>
       <docs>http://blogs.law.harvard.edu/tech/rss</docs>
       <generator>weewx 3.9.1</generator>
       <ttl>10,000000 minutes</ttl>
       
       <item>
-         <title>Weather Conditions at 15/12/26 01:10:00</title>
+         <title>Weather Conditions at 15/12/26 01:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-           Outside temperature: 0,6&#176;C; 
+           Outside temperature: 0,5&#176;C; 
            Barometer: 1027,9 mbar; 
            Wind: 0,0 m/s from    N/A; 
            Rain rate: 0,0 mm/hr; 
            Inside temperature: 15,5&#176;C
          </description>
-         <pubDate>mar, 15 dic 2026 01:10:00 CET</pubDate>
+         <pubDate>mar, 15 dic 2026 01:20:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
-             Time:                15/12/26 01:10:00<br/>
-             Outside Temperature: 0,6&#176;C<br/>
+             Time:                15/12/26 01:20:00<br/>
+             Outside Temperature: 0,5&#176;C<br/>
              Inside Temperature:  15,5&#176;C<br/>
-             Wind Chill:          0,6&#176;C<br/>
-             Heat Index:          0,6&#176;C<br/>
-             Dewpoint:            0,0&#176;C<br/>
+             Wind Chill:          0,5&#176;C<br/>
+             Heat Index:          0,5&#176;C<br/>
+             Dewpoint:            -0,1&#176;C<br/>
              Humidity:            96%<br/>
              Barometer:           1027,9 mbar<br/>
              Wind:                0,0 m/s from    N/A<br/>
@@ -44,38 +44,38 @@
       </item>
 
       <item>
-         <title>Daily Weather Summary as of 15/12/26 01:10:00</title>
+         <title>Daily Weather Summary as of 15/12/26 01:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-	        Min outside temperature: 0,4&#176;C at 00:54:56;
+	        Min outside temperature: 0,4&#176;C at 01:11:50;
          	Max outside temperature: 1,2&#176;C at 00:16:50;
 	        Min inside temperature:  15,4&#176;C at 01:08:00;
 	        Max inside temperature:  15,7&#176;C at 00:00:04;
 	        Min barometer:           1027,7 mbar at 00:00:04;
 	        Max barometer:           1028,0 mbar at 00:19:02;
             Max wind :               0,0 m/s from    N/A at 00:00:04;
-            Rain today:              0,0 mm
+            Rain today:              0,2 mm
          </description>
-         <pubDate>mar, 15 dic 2026 01:10:00 CET</pubDate>
+         <pubDate>mar, 15 dic 2026 01:20:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
              Day:                     15 dic 2026<br/>
-	         Min Outside Temperature: 0,4&#176;C at 00:54:56<br/>
+	         Min Outside Temperature: 0,4&#176;C at 01:11:50<br/>
 	         Max Outside Temperature: 1,2&#176;C at 00:16:50<br/>
 	         Min Inside Temperature:  15,4&#176;C at 01:08:00<br/>
 	         Max Inside Temperature:  15,7&#176;C at 00:00:04<br/>
 	         Min Barometer:           1027,7 mbar at 00:00:04<br/>
 	         Max Barometer:           1028,0 mbar at 00:19:02<br/>
              Max Wind :               0,0 m/s from    N/A at 00:00:04<br/>
-             Rain today:              0,0 mm<br/>
+             Rain today:              0,2 mm<br/>
         </p>
       ]]></content:encoded>
       </item>
 
       <item>
-         <title>Monthly Weather Summary as of 15/12/26 01:10:00</title>
+         <title>Monthly Weather Summary as of 15/12/26 01:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/month.html</link>
          <description>
 	        Min outside temperature: -2,3&#176;C at 14/12/26 07:51:59;
@@ -85,9 +85,9 @@
 	        Min barometer:           1020,6 mbar at 11/12/26 15:49:03;
 	        Max barometer:           1033,4 mbar at 08/12/26 10:35:03;
             Max wind :               0,0 m/s from    N/A at 01/12/26 00:00:03;
-            Rain total for month:    2,6 mm
+            Rain total for month:    2,8 mm
          </description>
-         <pubDate>mar, 15 dic 2026 01:10:00 CET</pubDate>
+         <pubDate>mar, 15 dic 2026 01:20:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Month:                   diciembre 2026<br/>
@@ -98,13 +98,13 @@
 	         Min Barometer:           1020,6 mbar at 11/12/26 15:49:03<br/>
 	         Max Barometer:           1033,4 mbar at 08/12/26 10:35:03<br/>
              Max Wind :               0,0 m/s from    N/A at 01/12/26 00:00:03<br/>
-             Rain total for month:    2,6 mm<br/>
+             Rain total for month:    2,8 mm<br/>
         </p>
       ]]></content:encoded>
       </item>
 
       <item>
-         <title>Yearly Weather Summary as of 15/12/26 01:10:00</title>
+         <title>Yearly Weather Summary as of 15/12/26 01:20:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/year.html</link>
          <description>
 	        Min outside temperature: -5,4&#176;C at 06/01/26 07:26:21;
@@ -114,9 +114,9 @@
 	        Min barometer:           986,0 mbar at 05/02/26 09:40:00;
 	        Max barometer:           1033,4 mbar at 08/12/26 10:35:03;
             Max wind :               0,0 m/s from    N/A at 01/01/26 00:00:04;
-            Rain total for year:     485,8 mm
+            Rain total for year:     486,0 mm
          </description>
-         <pubDate>mar, 15 dic 2026 01:10:00 CET</pubDate>
+         <pubDate>mar, 15 dic 2026 01:20:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Year:                    2026<br/>
@@ -127,7 +127,7 @@
 	         Min Barometer:           986,0 mbar at 05/02/26 09:40:00<br/>
 	         Max Barometer:           1033,4 mbar at 08/12/26 10:35:03<br/>
              Max Wind :               0,0 m/s from    N/A at 01/01/26 00:00:04<br/>
-             Rain total for year:     485,8 mm<br/>
+             Rain total for year:     486,0 mm<br/>
         </p>
       ]]></content:encoded>
       </item>
