@@ -7,36 +7,36 @@
       <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
       <description>Current conditions, and daily, monthly, and yearly summaries</description>
       <language>en-us</language>
-      <pubDate>s&#225;b, 19 dic 2026 19:00:00 CET</pubDate>
+      <pubDate>s&#225;b, 19 dic 2026 19:10:00 CET</pubDate>
 
-      <lastBuildDate>s&#225;b, 19 dic 2026 19:00:00 CET</lastBuildDate>
+      <lastBuildDate>s&#225;b, 19 dic 2026 19:10:00 CET</lastBuildDate>
       <docs>http://blogs.law.harvard.edu/tech/rss</docs>
       <generator>weewx 3.9.1</generator>
       <ttl>10,000000 minutes</ttl>
       
       <item>
-         <title>Weather Conditions at 19/12/26 19:00:00</title>
+         <title>Weather Conditions at 19/12/26 19:10:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-           Outside temperature: 5,7&#176;C; 
-           Barometer: 1003,0 mbar; 
+           Outside temperature: 5,6&#176;C; 
+           Barometer: 1003,1 mbar; 
            Wind: 0,0 m/s from    N/A; 
            Rain rate: 0,0 mm/hr; 
            Inside temperature: 16,0&#176;C
          </description>
-         <pubDate>s&#225;b, 19 dic 2026 19:00:00 CET</pubDate>
+         <pubDate>s&#225;b, 19 dic 2026 19:10:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
-             Time:                19/12/26 19:00:00<br/>
-             Outside Temperature: 5,7&#176;C<br/>
+             Time:                19/12/26 19:10:00<br/>
+             Outside Temperature: 5,6&#176;C<br/>
              Inside Temperature:  16,0&#176;C<br/>
-             Wind Chill:          5,7&#176;C<br/>
-             Heat Index:          5,7&#176;C<br/>
-             Dewpoint:            5,1&#176;C<br/>
+             Wind Chill:          5,6&#176;C<br/>
+             Heat Index:          5,6&#176;C<br/>
+             Dewpoint:            5,0&#176;C<br/>
              Humidity:            96%<br/>
-             Barometer:           1003,0 mbar<br/>
+             Barometer:           1003,1 mbar<br/>
              Wind:                0,0 m/s from    N/A<br/>
              Rain Rate:           0,0 mm/hr<br/>
         </p>
@@ -44,27 +44,27 @@
       </item>
 
       <item>
-         <title>Daily Weather Summary as of 19/12/26 19:00:00</title>
+         <title>Daily Weather Summary as of 19/12/26 19:10:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-	        Min outside temperature: 5,6&#176;C at 18:58:05;
+	        Min outside temperature: 5,6&#176;C at 19:07:49;
          	Max outside temperature: 14,9&#176;C at 13:10:56;
-	        Min inside temperature:  16,0&#176;C at 18:50:00;
+	        Min inside temperature:  15,9&#176;C at 19:06:01;
 	        Max inside temperature:  17,1&#176;C at 00:00:03;
 	        Min barometer:           1000,0 mbar at 16:10:02;
 	        Max barometer:           1009,1 mbar at 00:00:03;
             Max wind :               0,0 m/s from    N/A at 00:00:03;
             Rain today:              3,2 mm
          </description>
-         <pubDate>s&#225;b, 19 dic 2026 19:00:00 CET</pubDate>
+         <pubDate>s&#225;b, 19 dic 2026 19:10:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
              Day:                     19 dic 2026<br/>
-	         Min Outside Temperature: 5,6&#176;C at 18:58:05<br/>
+	         Min Outside Temperature: 5,6&#176;C at 19:07:49<br/>
 	         Max Outside Temperature: 14,9&#176;C at 13:10:56<br/>
-	         Min Inside Temperature:  16,0&#176;C at 18:50:00<br/>
+	         Min Inside Temperature:  15,9&#176;C at 19:06:01<br/>
 	         Max Inside Temperature:  17,1&#176;C at 00:00:03<br/>
 	         Min Barometer:           1000,0 mbar at 16:10:02<br/>
 	         Max Barometer:           1009,1 mbar at 00:00:03<br/>
@@ -75,7 +75,7 @@
       </item>
 
       <item>
-         <title>Monthly Weather Summary as of 19/12/26 19:00:00</title>
+         <title>Monthly Weather Summary as of 19/12/26 19:10:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/month.html</link>
          <description>
 	        Min outside temperature: -2,4&#176;C at 16/12/26 06:44:46;
@@ -87,7 +87,7 @@
             Max wind :               0,0 m/s from    N/A at 01/12/26 00:00:03;
             Rain total for month:    13,8 mm
          </description>
-         <pubDate>s&#225;b, 19 dic 2026 19:00:00 CET</pubDate>
+         <pubDate>s&#225;b, 19 dic 2026 19:10:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Month:                   diciembre 2026<br/>
@@ -104,7 +104,7 @@
       </item>
 
       <item>
-         <title>Yearly Weather Summary as of 19/12/26 19:00:00</title>
+         <title>Yearly Weather Summary as of 19/12/26 19:10:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/year.html</link>
          <description>
 	        Min outside temperature: -5,4&#176;C at 06/01/26 07:26:21;
@@ -116,7 +116,7 @@
             Max wind :               0,0 m/s from    N/A at 01/01/26 00:00:04;
             Rain total for year:     497,0 mm
          </description>
-         <pubDate>s&#225;b, 19 dic 2026 19:00:00 CET</pubDate>
+         <pubDate>s&#225;b, 19 dic 2026 19:10:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Year:                    2026<br/>
