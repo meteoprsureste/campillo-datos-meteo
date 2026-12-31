@@ -7,36 +7,36 @@
       <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
       <description>Current conditions, and daily, monthly, and yearly summaries</description>
       <language>en-us</language>
-      <pubDate>vie, 01 ene 2027 00:30:00 CET</pubDate>
+      <pubDate>vie, 01 ene 2027 00:40:00 CET</pubDate>
 
-      <lastBuildDate>vie, 01 ene 2027 00:30:00 CET</lastBuildDate>
+      <lastBuildDate>vie, 01 ene 2027 00:40:00 CET</lastBuildDate>
       <docs>http://blogs.law.harvard.edu/tech/rss</docs>
       <generator>weewx 3.9.1</generator>
       <ttl>10,000000 minutes</ttl>
       
       <item>
-         <title>Weather Conditions at 01/01/27 00:30:00</title>
+         <title>Weather Conditions at 01/01/27 00:40:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-           Outside temperature: 2,1&#176;C; 
-           Barometer: 1021,9 mbar; 
+           Outside temperature: 2,0&#176;C; 
+           Barometer: 1021,8 mbar; 
            Wind: 0,0 m/s from    N/A; 
            Rain rate: 0,0 mm/hr; 
            Inside temperature: 12,8&#176;C
          </description>
-         <pubDate>vie, 01 ene 2027 00:30:00 CET</pubDate>
+         <pubDate>vie, 01 ene 2027 00:40:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
-             Time:                01/01/27 00:30:00<br/>
-             Outside Temperature: 2,1&#176;C<br/>
+             Time:                01/01/27 00:40:00<br/>
+             Outside Temperature: 2,0&#176;C<br/>
              Inside Temperature:  12,8&#176;C<br/>
-             Wind Chill:          2,1&#176;C<br/>
-             Heat Index:          2,1&#176;C<br/>
+             Wind Chill:          2,0&#176;C<br/>
+             Heat Index:          2,0&#176;C<br/>
              Dewpoint:            0,5&#176;C<br/>
-             Humidity:            89%<br/>
-             Barometer:           1021,9 mbar<br/>
+             Humidity:            90%<br/>
+             Barometer:           1021,8 mbar<br/>
              Wind:                0,0 m/s from    N/A<br/>
              Rain Rate:           0,0 mm/hr<br/>
         </p>
@@ -44,29 +44,29 @@
       </item>
 
       <item>
-         <title>Daily Weather Summary as of 01/01/27 00:30:00</title>
+         <title>Daily Weather Summary as of 01/01/27 00:40:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html</link>
          <description>
-	        Min outside temperature: 2,1&#176;C at 00:27:56;
+	        Min outside temperature: 2,0&#176;C at 00:30:40;
          	Max outside temperature: 2,6&#176;C at 00:00:04;
 	        Min inside temperature:  12,8&#176;C at 00:11:00;
 	        Max inside temperature:  12,8&#176;C at 00:10:00;
-	        Min barometer:           1021,8 mbar at 00:01:02;
+	        Min barometer:           1021,7 mbar at 00:34:02;
 	        Max barometer:           1022,1 mbar at 00:17:02;
             Max wind :               0,0 m/s from    N/A at 00:00:04;
             Rain today:              0,0 mm
          </description>
-         <pubDate>vie, 01 ene 2027 00:30:00 CET</pubDate>
+         <pubDate>vie, 01 ene 2027 00:40:00 CET</pubDate>
 	     <geo:lat>39.19</geo:lat>
     	 <geo:long>-3.3</geo:long>
  		 <content:encoded><![CDATA[
            <p>
              Day:                     01 ene 2027<br/>
-	         Min Outside Temperature: 2,1&#176;C at 00:27:56<br/>
+	         Min Outside Temperature: 2,0&#176;C at 00:30:40<br/>
 	         Max Outside Temperature: 2,6&#176;C at 00:00:04<br/>
 	         Min Inside Temperature:  12,8&#176;C at 00:11:00<br/>
 	         Max Inside Temperature:  12,8&#176;C at 00:10:00<br/>
-	         Min Barometer:           1021,8 mbar at 00:01:02<br/>
+	         Min Barometer:           1021,7 mbar at 00:34:02<br/>
 	         Max Barometer:           1022,1 mbar at 00:17:02<br/>
              Max Wind :               0,0 m/s from    N/A at 00:00:04<br/>
              Rain today:              0,0 mm<br/>
@@ -75,27 +75,27 @@
       </item>
 
       <item>
-         <title>Monthly Weather Summary as of 01/01/27 00:30:00</title>
+         <title>Monthly Weather Summary as of 01/01/27 00:40:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/month.html</link>
          <description>
-	        Min outside temperature: 2,1&#176;C at 01/01/27 00:27:56;
+	        Min outside temperature: 2,0&#176;C at 01/01/27 00:30:40;
          	Max outside temperature: 2,6&#176;C at 01/01/27 00:00:04;
 	        Min inside temperature:  12,8&#176;C at 01/01/27 00:11:00;
 	        Max inside temperature:  12,8&#176;C at 01/01/27 00:10:00;
-	        Min barometer:           1021,8 mbar at 01/01/27 00:01:02;
+	        Min barometer:           1021,7 mbar at 01/01/27 00:34:02;
 	        Max barometer:           1022,1 mbar at 01/01/27 00:17:02;
             Max wind :               0,0 m/s from    N/A at 01/01/27 00:00:04;
             Rain total for month:    0,0 mm
          </description>
-         <pubDate>vie, 01 ene 2027 00:30:00 CET</pubDate>
+         <pubDate>vie, 01 ene 2027 00:40:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Month:                   enero 2027<br/>
 	         Max Outside Temperature: 2,6&#176;C at 01/01/27 00:00:04<br/>
-	         Min Outside Temperature: 2,1&#176;C at 01/01/27 00:27:56<br/>
+	         Min Outside Temperature: 2,0&#176;C at 01/01/27 00:30:40<br/>
 	         Max Inside Temperature:  12,8&#176;C at 01/01/27 00:10:00<br/>
 	         Min Inside Temperature:  12,8&#176;C at 01/01/27 00:11:00<br/>
-	         Min Barometer:           1021,8 mbar at 01/01/27 00:01:02<br/>
+	         Min Barometer:           1021,7 mbar at 01/01/27 00:34:02<br/>
 	         Max Barometer:           1022,1 mbar at 01/01/27 00:17:02<br/>
              Max Wind :               0,0 m/s from    N/A at 01/01/27 00:00:04<br/>
              Rain total for month:    0,0 mm<br/>
@@ -104,27 +104,27 @@
       </item>
 
       <item>
-         <title>Yearly Weather Summary as of 01/01/27 00:30:00</title>
+         <title>Yearly Weather Summary as of 01/01/27 00:40:00</title>
          <link>http://pruebatiemposureste.atwebpages.com/meteorpi/index.html/year.html</link>
          <description>
-	        Min outside temperature: 2,1&#176;C at 01/01/27 00:27:56;
+	        Min outside temperature: 2,0&#176;C at 01/01/27 00:30:40;
          	Max outside temperature: 2,6&#176;C at 01/01/27 00:00:04;
 	        Min inside temperature:  12,8&#176;C at 01/01/27 00:11:00;
 	        Max inside temperature:  12,8&#176;C at 01/01/27 00:10:00;
-	        Min barometer:           1021,8 mbar at 01/01/27 00:01:02;
+	        Min barometer:           1021,7 mbar at 01/01/27 00:34:02;
 	        Max barometer:           1022,1 mbar at 01/01/27 00:17:02;
             Max wind :               0,0 m/s from    N/A at 01/01/27 00:00:04;
             Rain total for year:     0,0 mm
          </description>
-         <pubDate>vie, 01 ene 2027 00:30:00 CET</pubDate>
+         <pubDate>vie, 01 ene 2027 00:40:00 CET</pubDate>
  		 <content:encoded><![CDATA[
            <p>
              Year:                    2027<br/>
 	         Max Outside Temperature: 2,6&#176;C at 01/01/27 00:00:04<br/>
-	         Min Outside Temperature: 2,1&#176;C at 01/01/27 00:27:56<br/>
+	         Min Outside Temperature: 2,0&#176;C at 01/01/27 00:30:40<br/>
 	         Max Inside Temperature:  12,8&#176;C at 01/01/27 00:10:00<br/>
 	         Min Inside Temperature:  12,8&#176;C at 01/01/27 00:11:00<br/>
-	         Min Barometer:           1021,8 mbar at 01/01/27 00:01:02<br/>
+	         Min Barometer:           1021,7 mbar at 01/01/27 00:34:02<br/>
 	         Max Barometer:           1022,1 mbar at 01/01/27 00:17:02<br/>
              Max Wind :               0,0 m/s from    N/A at 01/01/27 00:00:04<br/>
              Rain total for year:     0,0 mm<br/>
